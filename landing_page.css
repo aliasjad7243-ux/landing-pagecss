@@ -1,0 +1,435 @@
+* {
+    box-sizing: border-box
+}
+
+html {
+    scroll-behavior: smooth
+}
+
+body {
+    margin: 0;
+    background: #eeeeef;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #111
+}
+
+.page {
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 22px;
+    background: #eeeeef
+}
+
+.hero {
+    height: 424px;
+    position: relative;
+    background: #55577f;
+    color: #fff;
+    overflow: hidden
+}
+
+.white-corner {
+    position: absolute;
+    inset: 0 auto auto 0;
+    width: 34%;
+    height: 100%;
+    background: #fff;
+    clip-path: polygon(0 0, 100% 0, 0 64%)
+}
+
+.logo {
+    position: absolute;
+    z-index: 2;
+    top: 20px;
+    left: 14px;
+    width: 205px;
+    height: 140px;
+    display: block
+}
+
+.logo img {
+    width: 100%;
+    height: 80%;
+    object-fit: contain
+}
+
+nav {
+    position: absolute;
+    right: 38px;
+    top: 38px;
+    z-index: 3;
+    display: flex;
+    gap: 17px
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 5px
+}
+
+.hero-copy {
+    position: absolute;
+    left: 14px;
+    right: 20px;
+    bottom: 22px;
+    z-index: 2
+}
+
+.eyebrow {
+    display: inline-block;
+    background: #64738a;
+    border-radius: 18px;
+    padding: 5px 9px;
+    font-size: 10px;
+    font-weight: bold
+}
+
+.hero h1 {
+    font-size: 27px;
+    letter-spacing: 5px;
+    margin: 38px 0 10px;
+    font-weight: 700
+}
+
+.hero-copy p {
+    font-size: 11px;
+    letter-spacing: 5px;
+    font-weight: bold;
+    margin: 0 0 15px
+}
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid #aeb3c5;
+    border-radius: 12px;
+    padding: 8px 14px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 2px;
+    background: rgba(40, 45, 75, .25)
+}
+
+.button span {
+    font-size: 25px;
+    line-height: 16px
+}
+
+.products {
+    padding: 25px 2% 8px;
+    text-align: center
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    color: #55577f;
+    margin: 0 0 6px
+}
+
+.section-heading p {
+    font-size: 16px;
+    letter-spacing: 9px;
+    color: #a7a7b2;
+    font-weight: bold;
+    margin: 0
+}
+
+.underline {
+    display: block;
+    width: 124px;
+    height: 4px;
+    background: #9eb3d4;
+    margin: 10px auto 21px
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 2.5%;
+    align-items: start
+}
+
+.product-card {
+    overflow: hidden;
+    border: 1px solid #dedee2;
+    border-radius: 22px;
+    background: #e9e9eb;
+    text-align: left;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, .03)
+    
+}
+
+.product-card>img {
+    display: block;
+    width: 100%;
+    height: 175px;
+    object-fit: cover
+}
+
+.product-info {
+    background: #fff;
+    padding: 7px 16px 5px;
+    min-height: 70px
+}
+
+.product-info h3 {
+    font-size: 18px;
+    margin: 0 0 1px;
+    font-weight: 700
+}
+
+.product-info p {
+    font-size: 14px;
+    color: #aaa;
+    margin: 0
+}
+
+.product-info a {
+    display: block;
+    color: #5787c7;
+    font-size: 19px;
+    font-weight: bold;
+    text-decoration: none;
+    line-height: 23px
+}
+
+.product-info a span {
+    font-size: 24px;
+    vertical-align: -2px
+}
+
+.brands {
+    max-width: 1000px;
+    margin: 48px auto 18px;
+    background: #fff;
+    border-radius: 22px;
+    padding: 8px 24px 22px
+}
+
+.brands h3 {
+    font-size: 16px;
+    letter-spacing: 9px;
+    color: #aaa;
+    margin: 0 0 20px
+}
+
+.brand-list {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+    font-weight: bold;
+    font-size: 19px;
+    white-space: nowrap
+}
+
+.apple {
+    font-size: 19px
+}
+
+.sony {
+    font-family: Georgia, serif
+}
+
+.samsung {
+    color: #173e91;
+    font-size: 16px
+}
+
+.hp {
+    font-style: italic;
+    color: #4e8ed4;
+    font-size: 27px;
+    border-radius: 50%
+}
+
+.dell {
+    color: #6d9bd2;
+    font-size: 17px
+}
+
+.dell span {
+    color: #888;
+    font-size: 14px;
+    font-weight: normal
+}
+
+.lenovo {
+    color: #c52635;
+    font-style: italic
+}
+
+.lg {
+    color: #888
+    
+}
+.lg img{
+    width: 100px;
+    height: 100px;
+}
+
+footer {
+    color: #b9b9c4;
+    letter-spacing: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 0 0 0;
+    margin-top: 0
+}
+
+footer i {
+    display: inline-block;
+    height: 29px;
+    border-left: 3px solid #aaa;
+    margin: 0 7px -8px
+}
+
+@media(max-width:900px) {
+    .hero {
+        height: 390px
+    }
+
+    .logo {
+        width: 160px;
+        height: 140px
+    }
+
+    .hero h1 {
+        font-size: 23px
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px
+    }
+
+    .brands {
+        margin-top: 32px
+    }
+
+    .brand-list {
+        flex-wrap: wrap;
+        justify-content: center
+    }
+
+    .section-heading p {
+        letter-spacing: 5px
+    }
+}
+
+@media(max-width:520px) {
+    .page {
+        border-radius: 0
+    }
+
+    .hero {
+        height: 360px
+    }
+
+    .white-corner {
+        width: 58%;
+        height: 58%
+    }
+
+    .logo {
+        width: 130px;
+        height: 112px;
+        top: 12px;
+        left: 8px
+    }
+
+    nav {
+        right: 15px;
+        top: 20px;
+        gap: 10px
+    }
+
+    nav a {
+        font-size: 10px;
+        letter-spacing: 2px
+    }
+
+    .hero-copy {
+        bottom: 20px
+    }
+
+    .hero h1 {
+        font-size: 20px;
+        letter-spacing: 2px;
+        margin-top: 28px
+    }
+
+    .hero-copy p {
+        font-size: 9px;
+        letter-spacing: 2px;
+        line-height: 1.7
+    }
+
+    .products {
+        padding: 22px 4% 10px
+    }
+
+    .section-heading h2 {
+        font-size: 27px
+    }
+
+    .section-heading p {
+        font-size: 11px;
+        letter-spacing: 3px
+    }
+
+    .product-grid {
+        gap: 12px
+    }
+
+    .product-card {
+        border-radius: 14px
+    }
+
+    .product-card>img {
+        height: 130px
+    }
+
+    .product-info {
+        padding: 7px 9px
+    }
+
+    .product-info h3 {
+        font-size: 14px
+    }
+
+    .product-info p {
+        font-size: 11px
+    }
+
+    .product-info a {
+        font-size: 15px
+    }
+
+    .brands {
+        padding: 12px;
+        margin-top: 25px
+    }
+
+    .brands h3 {
+        font-size: 12px;
+        letter-spacing: 4px
+    }
+
+    .brand-list {
+        font-size: 15px;
+        gap: 13px
+    }
+
+    footer {
+        font-size: 9px;
+        letter-spacing: 3px
+    }
+}
